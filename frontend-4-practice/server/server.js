@@ -6,14 +6,6 @@ function wait(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-function jsonResponse(data, status = 200) {
-  return {
-    status,
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(data)
-  };
-}
-
 function getDateKey(day, month, year) {
   return `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
