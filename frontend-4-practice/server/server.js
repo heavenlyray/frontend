@@ -21,7 +21,6 @@ export function mockApiPlugin() {
         }
 
         await wait(DELAY_MS);
-
         const url = new URL(req.url, "http://localhost");
 
         if (req.method === "GET" && url.pathname === "/api/booking/today") {
@@ -45,7 +44,6 @@ export function mockApiPlugin() {
             return;
           }
 
-          // Демонстрация обработки ошибки доступна через ?error=1.
           if (url.searchParams.get("error") === "1") {
             res.statusCode = 500;
             res.setHeader("Content-Type", "application/json");
