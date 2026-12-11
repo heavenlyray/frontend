@@ -50,3 +50,4 @@ h1,h2,h3,p{margin-top:0} h1{margin-bottom:12px;font:500 clamp(42px,5vw,62px)/.99
 .booking-summary{flex-direction:column;padding:21px 18px}.summary-items{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px}.summary-action{min-width:0;padding:17px 0 0;border-top:1px solid var(--line);border-left:0;text-align:left}
 .summary-price{display:flex;justify-content:space-between;align-items:center}.summary-price small{margin:0}.summary-price strong{font-size:22px}.secure-note{text-align:left}.back-row{align-items:flex-start;gap:14px}.help-text{max-width:145px;text-align:right;line-height:1.5}
 .site-footer{gap:10px;font-size:7px}.site-footer span:nth-child(2){display:none}}
+
