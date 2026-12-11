@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Выбор даты и времени для записи в BRUTAL BARBER CLUB">
+  <title>Выбор даты и времени — BRUTAL BARBER CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="BRUTAL BARBER CLUB — главная">
+        <span class="brand-mark">B<span>.</span></span>
+        <span class="brand-name">BRUTAL<span>BARBER CLUB</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#booking">Запись</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+79991234567">+7 (999) 123-45-67</a>
+    </header>
+    <main id="top" class="booking-main">
+      <div class="intro-row">
+        <div>
+          <p class="eyebrow">BRUTAL BARBER CLUB <span>·</span> ОНЛАЙН-ЗАПИСЬ</p>
+          <h1>Выберите дату<br><em>и время</em></h1>
+          <p class="intro-copy">Остался последний шаг перед встречей с мастером.</p>
+        </div>
+        <div class="step-indicator" aria-label="Шаг 4 из 5">
+          <span class="step-number">04</span><span class="step-caption">ШАГ ИЗ 05</span>
+          <div class="step-track"><span></span></div>
+        </div>
+      </div>
+      <section id="booking" class="booking-layout" aria-label="Выбор даты и времени записи">
+        <div class="calendar-panel panel">
+          <div class="panel-heading">
+            <div><p class="section-kicker">ВАШЕ РАСПИСАНИЕ</p><h2 id="calendar-month-title">Загрузка…</h2></div>
+            <div class="month-controls" aria-label="Переключение месяца">
+              <button class="icon-button" type="button" data-month-change="-1" aria-label="Предыдущий месяц">‹</button>
+              <button class="icon-button" type="button" data-month-change="1" aria-label="Следующий месяц">›</button>
+            </div>
+          </div>
+          <div class="calendar-grid" id="calendar-grid" role="group" aria-label="Календарь">
+          </div>
+          <div class="calendar-legend">
+            <span><i class="legend-dot legend-available"></i>Есть время</span><span><i class="legend-dot legend-selected"></i>Выбрано</span><span><i class="legend-dot legend-unavailable"></i>Нет мест</span>
+          </div>
+          <div class="selected-date-note">
+            <span class="date-icon" id="selected-date-number">—</span><span><strong id="selected-date-label">Выберите дату</strong><small id="selected-date-availability">Загрузка доступных слотов…</small></span><span class="date-check">✓</span>
+          </div>
+        </div>
+        <aside class="time-panel panel">
+          <div class="panel-heading time-heading">
+            <div><p class="section-kicker">СВОБОДНЫЕ СЛОТЫ</p><h2>Выберите время</h2></div><span class="timezone">МСК</span>
+          </div>
+          <p class="time-description" id="time-date-label">Загрузка даты…</p>
+          <div id="time-slots-container" aria-live="polite"></div>
+          <div class="slot-hint"><span class="hint-square"></span>Свободно <span class="hint-square hint-busy"></span>Занято</div>
+        </aside>
+      </section>
+      <section class="booking-summary panel" aria-label="Детали вашей записи">
+        <div class="summary-details"><p class="section-kicker">ВАША ЗАПИСЬ</p><div class="summary-items">
+          <div class="summary-item"><span class="summary-icon">✦</span><span><small>МАСТЕР</small><strong>Александр Волков</strong></span></div>
+          <div class="summary-item"><span class="summary-icon">✂</span><span><small>УСЛУГА</small><strong>Мужская стрижка</strong></span></div>
+          <div class="summary-item"><span class="summary-icon">◷</span><span><small>ДАТА И ВРЕМЯ</small><strong id="summary-date-time">Выберите дату и время</strong></span></div>
+        </div></div>
+        <div class="summary-action"><div class="summary-price"><small>ИТОГО К ОПЛАТЕ</small><strong>2 500 ₽</strong></div><button class="continue-button" id="continue-button" type="button" disabled>Продолжить <span>→</span></button><p class="secure-note">Без предоплаты · Отмена бесплатная</p></div>
+      </section>
+      <div class="back-row"><a href="#booking" class="back-link">← <span>Вернуться к выбору услуги</span></a><span class="help-text">Нужна помощь? <a href="tel:+79991234567">Свяжитесь с нами</a></span></div>
+    </main>
+    <footer id="contacts" class="site-footer"><span>© 2026 BRUTAL BARBER CLUB</span><span>ХАРАКТЕР В ДЕТАЛЯХ.</span><a href="tel:+79991234567">+7 (999) 123-45-67</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
