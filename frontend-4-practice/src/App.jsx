@@ -235,6 +235,7 @@ export default function App() {
   const [slotsLoading, setSlotsLoading] = useState(false);
   const [slotsError, setSlotsError] = useState("");
   const requestId = useRef(0);
+  const [todayRetry, setTodayRetry] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
@@ -256,7 +257,7 @@ export default function App() {
     }
     loadToday();
     return () => { cancelled = true; };
-  }, []);
+  }, [todayRetry]);
 
   useEffect(() => {
     if (!today || selectedDay === null || currentMonth === null || currentYear === null) return;
@@ -331,8 +332,7 @@ export default function App() {
     setSlots([]);
     setTodayError("");
     setTodayLoading(true);
-    // Перезапуск загрузки выполняется обновлением ключа загрузки.
-    window.location.reload();
+    setTodayRetry((value) => value + 1);
   }
 
   if (todayLoading) {
